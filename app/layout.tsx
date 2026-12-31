@@ -43,6 +43,9 @@ export default function RootLayout({
               <Link href="/" className="hover:text-[#FFB800]">
                 Home
               </Link>
+              <Link href="/notes" className="hover:text-[#FFB800]">
+                Chapter Notes
+              </Link>
               <Link href="/up-board-time-table-2027" className="hover:text-[#FFB800]">
                 Time Table 2027
               </Link>
@@ -71,6 +74,10 @@ export default function RootLayout({
             UP Board Class 10th &amp; Class 12th Science Exam Prep 2027 •{' '}
             <Link href="/about" className="text-[#00E5FF] underline">
               About Founder
+            </Link>{' '}
+            •{' '}
+            <Link href="/privacy-policy" className="text-[#00E5FF] underline">
+              Privacy Policy
             </Link>{' '}
             •{' '}
             <a
