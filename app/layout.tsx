@@ -4,7 +4,7 @@ import { PLAY_STORE_URL } from '@/lib/data';
 import './globals.css';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.swgayanbhumi.in'),
+  metadataBase: new URL('https://swgayanbhumi.in'),
   title: {
     default: 'SW Gyan Bhumi — UP Board 2027 Model Paper, PYQ & Notes (Class 10 & 12)',
     template: '%s | SW Gyan Bhumi',

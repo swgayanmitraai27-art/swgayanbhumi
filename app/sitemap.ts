@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next';
 import { getAllPapers } from '@/lib/data';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const base = 'https://www.swgayanbhumi.in';
+  const base = 'https://swgayanbhumi.in';
   const papers = await getAllPapers();
 
   const staticRoutes: MetadataRoute.Sitemap = [
