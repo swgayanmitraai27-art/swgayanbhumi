@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://swgayanbhumi.in/sitemap.xml',
+    sitemap: 'https://www.swgayanbhumi.in/sitemap.xml',
   };
 }
