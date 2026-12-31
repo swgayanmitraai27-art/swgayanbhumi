@@ -18,7 +18,7 @@ export default async function TimetablePage() {
         <h1 className="text-2xl font-extrabold md:text-3xl">
           UP Board Exam Time Table 2027 (5 Feb – 24 Feb 2027)
         </h1>
-        <p className="mt-2 text-sm text-[#9AA5B8]">
+        <p className="mt-2 text-sm text-[#CBD5E1]">
           Class 10th (Morning Shift 08:30 AM – 11:45 AM) &amp; Class 12th Science (Evening Shift 02:00 PM – 05:15 PM)
         </p>
         <a

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicyPage() {
   return (
-    <div className="space-y-4 rounded-2xl border border-[#262F40] bg-[#161B24] p-6 text-sm leading-relaxed text-[#9AA5B8] md:p-10">
+    <div className="space-y-4 rounded-2xl border border-[#262F40] bg-[#161B24] p-6 text-sm leading-relaxed text-[#CBD5E1] md:p-10">
       <h1 className="text-2xl font-extrabold text-[#F5F7FA] md:text-3xl">
         Privacy Policy — SW Gyan Bhumi
       </h1>

@@ -34,7 +34,7 @@ export default async function HomePage() {
         <h1 className="mt-4 text-3xl font-extrabold leading-tight md:text-5xl">
           UP Board 2027 Model Papers, 2015–2026 PYQs &amp; Mind Maps
         </h1>
-        <p className="mt-3 max-w-2xl text-sm text-[#9AA5B8] md:text-base">
+        <p className="mt-3 max-w-2xl text-sm text-[#CBD5E1] md:text-base">
           यूपी बोर्ड कक्षा 10 व कक्षा 12 विज्ञान (PCM/PCB) के 1,200+ पिछले वर्षों के पेपर,
           211 ज़ूम करने योग्य SVG Mind Maps, और 50 MCQs प्रति चैप्टर OMR क्विज़।
         </p>
@@ -89,7 +89,7 @@ export default async function HomePage() {
               <h3 className="mt-3 text-base font-extrabold text-[#F5F7FA]">
                 {p.title}
               </h3>
-              <p className="mt-1 text-xs text-[#9AA5B8]">{p.summary}</p>
+              <p className="mt-1 text-xs text-[#CBD5E1]">{p.summary}</p>
             </Link>
           ))}
         </div>
@@ -99,7 +99,7 @@ export default async function HomePage() {
           <h3 className="text-lg font-extrabold text-[#FFB800]">
             🔒 बाक़ी सभी 1,220+ PDFs, 211 Mind Maps और OMR Quiz ऐप में अनलॉक करें!
           </h3>
-          <p className="mt-2 text-xs text-[#9AA5B8]">
+          <p className="mt-2 text-xs text-[#CBD5E1]">
             वेबसाइट पर केवल सैंपल प्रीव्यू उपलब्ध है। पूरा सिलेबस, AI Doubt Solver और
             Pomodoro Timer के लिए आधिकारिक ऐप डाउनलोड करें।
           </p>

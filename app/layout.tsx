@@ -39,7 +39,7 @@ export default function RootLayout({
                 SW Gyan Bhumi
               </span>
             </Link>
-            <nav className="hidden items-center gap-5 text-sm font-semibold text-[#9AA5B8] md:flex">
+            <nav className="hidden items-center gap-5 text-sm font-semibold text-[#CBD5E1] md:flex">
               <Link href="/" className="hover:text-[#FFB800]">
                 Home
               </Link>
@@ -66,7 +66,7 @@ export default function RootLayout({
 
         <main className="mx-auto max-w-6xl px-4 py-8">{children}</main>
 
-        <footer className="mt-16 border-t border-[#262F40] bg-[#12161F] py-8 text-center text-xs text-[#9AA5B8]">
+        <footer className="mt-16 border-t border-[#262F40] bg-[#12161F] py-8 text-center text-xs text-[#CBD5E1]">
           <p className="font-bold text-[#F5F7FA]">
             SW Gyan Bhumi — Founded by Aditya Maurya (Founder &amp; CEO)
           </p>

@@ -18,7 +18,7 @@ export default async function NotesIndexPage() {
         <h1 className="text-2xl font-extrabold md:text-3xl">
           UP Board Chapterwise Full &amp; 10-Min Short Notes ({notes.length} Chapters)
         </h1>
-        <p className="mt-2 text-sm text-[#9AA5B8]">
+        <p className="mt-2 text-sm text-[#CBD5E1]">
           Class 10th &amp; Class 12th Science के सभी चैप्टर्स के नोट्स। पूरा PDF देखने के लिए
           SW Gyan Bhumi App डाउनलोड करें।
         </p>

@@ -33,7 +33,7 @@ export default function AboutPage() {
       <p className="mt-1 text-sm font-bold text-[#00E5FF]">
         Founder &amp; CEO — SW Gyan Bhumi (UP Board Exam Prep 2027)
       </p>
-      <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#9AA5B8]">
+      <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#CBD5E1]">
         SW Gyan Bhumi की शुरुआत <strong className="text-[#F5F7FA]">Aditya Maurya</strong> ने
         UP Board कक्षा 10 और कक्षा 12 विज्ञान (PCM/PCB) के छात्रों को एक तेज़, साफ और
         परीक्षा-केंद्रित रिवीज़न प्लेटफॉर्म देने के उद्देश्य से की है — जहाँ 1,200+ PYQ PDFs,
