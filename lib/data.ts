@@ -37,13 +37,21 @@ export async function getAllPapers(): Promise<PaperItem[]> {
     });
     if (!res.ok) return [];
     const raw = (await res.json()) as Array<Record<string, unknown>>;
+    const seenSlugs = new Set<string>();
     return raw.map((item) => {
       const id = String(item.id ?? '');
       const title = String(item.title ?? id);
       const cls = String(item.class ?? '10') === '12' ? '12' : '10';
       const subject = String(item.subject ?? 'General');
       const year = Number(item.year ?? 2027);
-      const slug = toSlug(`up-board-class-${cls}-${subject}-${year}-${id}`);
+      const baseSlug = toSlug(`up-board-class-${cls}-${subject}-${year}`);
+      let slug = baseSlug;
+      if (seenSlugs.has(slug)) {
+        const shortSuffix = toSlug(id).split('-').slice(-2).join('-');
+        slug = `${baseSlug}-${shortSuffix}`;
+        if (seenSlugs.has(slug)) slug = `${baseSlug}-${toSlug(id)}`;
+      }
+      seenSlugs.add(slug);
       return {
         id,
         class: cls,
